@@ -1,0 +1,180 @@
+/* Cinematic serif display font inspired by movie-poster gold lettering */
+.font-cinematic {
+  font-family: 'Cormorant Garamond', 'Forum', Georgia, 'Times New Roman', serif;
+  letter-spacing: 0.04em;
+}
+body.theme-gold #titleMain,
+body.theme-gold #modalExpiredTitle,
+body.theme-gold #termsModalTitle,
+body.theme-gold #settingsTitle {
+  font-family: 'Cormorant Garamond', 'Forum', Georgia, serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+body.theme-gold #displaySsid,
+body.theme-gold #displayPhone,
+body.theme-gold #displayPriceModal,
+body.theme-gold #selectedPlanSummary,
+body.theme-gold .tariff-name,
+body.theme-gold .tariff-price {
+  font-family: 'Cormorant Garamond', 'Forum', Georgia, serif;
+  letter-spacing: 0.03em;
+}
+body.theme-gold #titleMain {
+  font-size: 1.85rem;
+  line-height: 1.15;
+}
+
+body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(0.92); opacity: 0.7; }
+      70% { transform: scale(1.28); opacity: 0; }
+      100% { transform: scale(1.28); opacity: 0; }
+    }
+    .pulse-ring {
+      animation: pulseRing 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+    @keyframes popIn {
+      0% { opacity: 0; transform: scale(0.95) translateY(6px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .pop-in {
+      animation: popIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    /* macOS 27 Liquid Glass effect */
+    .liquid-glass {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.06));
+      backdrop-filter: blur(28px) saturate(180%);
+      -webkit-backdrop-filter: blur(28px) saturate(180%);
+      box-shadow:
+        0 18px 40px -12px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.28),
+        inset 0 -1px 0 0 rgba(255, 255, 255, 0.08);
+    }
+    .liquid-glass-menu {
+      background: linear-gradient(160deg, rgba(30, 41, 59, 0.82), rgba(15, 23, 42, 0.90));
+      backdrop-filter: blur(32px) saturate(200%);
+      -webkit-backdrop-filter: blur(32px) saturate(200%);
+      box-shadow:
+        0 24px 48px -12px rgba(0, 0, 0, 0.7),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.25);
+    }
+    /* Cinematic Gold Theme (inspired by black + metallic gold lettering) */
+    body.theme-gold {
+      background:
+        radial-gradient(circle at 18% 12%, rgba(229, 179, 82, 0.14), transparent 36%),
+        radial-gradient(circle at 82% 88%, rgba(184, 129, 40, 0.12), transparent 40%),
+        #000000 !important;
+      color: #f6ead0;
+    }
+    body.theme-gold .liquid-glass {
+      background: linear-gradient(135deg, rgba(229, 179, 82, 0.16), rgba(30, 22, 10, 0.65));
+      border-color: rgba(242, 206, 128, 0.28) !important;
+      box-shadow:
+        0 18px 40px -12px rgba(0, 0, 0, 0.85),
+        inset 0 1px 0 0 rgba(252, 226, 158, 0.30),
+        inset 0 -1px 0 0 rgba(122, 78, 16, 0.25);
+    }
+    body.theme-gold .liquid-glass-menu {
+      background: linear-gradient(160deg, rgba(24, 18, 9, 0.92), rgba(7, 5, 2, 0.97));
+      border-color: rgba(229, 179, 82, 0.35) !important;
+    }
+    body.theme-gold .portal-card {
+      background: linear-gradient(165deg, rgba(24, 19, 11, 0.86), rgba(8, 6, 3, 0.94)) !important;
+      border-color: rgba(229, 179, 82, 0.30) !important;
+      box-shadow:
+        0 28px 64px -18px rgba(0, 0, 0, 0.95),
+        0 0 42px -18px rgba(229, 179, 82, 0.28),
+        inset 0 1px 0 0 rgba(252, 226, 158, 0.22);
+    }
+    body.theme-gold .glow-top {
+      background: rgba(229, 179, 82, 0.22) !important;
+    }
+    body.theme-gold .glow-bottom {
+      background: rgba(184, 129, 40, 0.16) !important;
+    }
+    body.theme-gold .wifi-icon-box {
+      background: linear-gradient(135deg, #fce29e 0%, #e5b352 45%, #b88128 80%, #7a4e10 100%) !important;
+      box-shadow: 0 10px 28px -6px rgba(229, 179, 82, 0.45) !important;
+      color: #120c03 !important;
+    }
+    body.theme-gold .wifi-icon-box svg {
+      color: #160f04 !important;
+    }
+    body.theme-gold .pulse-ring {
+      background: rgba(229, 179, 82, 0.38) !important;
+    }
+    body.theme-gold .gold-text {
+      background: linear-gradient(180deg, #fff1c2 0%, #e5b352 48%, #b88128 85%, #8f5c16 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent !important;
+      text-shadow: 0 2px 18px rgba(229, 179, 82, 0.18);
+    }
+    body.theme-gold #badgeGuestAccess {
+      background: rgba(229, 179, 82, 0.12) !important;
+      border-color: rgba(242, 206, 128, 0.35) !important;
+      color: #f4d384 !important;
+    }
+    body.theme-gold #selectedPlanSummary {
+      color: #f2ca70 !important;
+    }
+    body.theme-gold .info-box {
+      background: rgba(0, 0, 0, 0.62) !important;
+      border-color: rgba(229, 179, 82, 0.22) !important;
+    }
+    body.theme-gold #statusBadge {
+      background: rgba(229, 179, 82, 0.15) !important;
+      border-color: rgba(229, 179, 82, 0.35) !important;
+      color: #f5d487 !important;
+    }
+    body.theme-gold #copyPasswordBtn {
+      background: linear-gradient(135deg, #fce29e 0%, #e5b352 48%, #b88128 100%) !important;
+      color: #140e04 !important;
+      box-shadow: 0 12px 30px -8px rgba(229, 179, 82, 0.45) !important;
+    }
+    body.theme-gold .tab-active-wifi,
+    body.theme-gold .tab-active-cartoons {
+      background: linear-gradient(135deg, #f8d98c 0%, #d9a13b 65%, #a8711c 100%) !important;
+      color: #140e04 !important;
+    }
+    body.theme-gold .tariff-selected {
+      border-color: rgba(242, 206, 128, 0.78) !important;
+      background: linear-gradient(135deg, rgba(229, 179, 82, 0.18), rgba(18, 13, 6, 0.85)) !important;
+      box-shadow: 0 10px 26px -10px rgba(229, 179, 82, 0.35) !important;
+    }
+    body.theme-gold .tariff-price-selected {
+      background: linear-gradient(135deg, #fce29e 0%, #d9a13b 100%) !important;
+      color: #140e04 !important;
+    }
+    body.theme-gold .tariff-upsell {
+      color: #e9c26b !important;
+    }
+    body.theme-gold .modal-surface {
+      background: linear-gradient(170deg, #161108 0%, #060402 100%) !important;
+      border-color: rgba(229, 179, 82, 0.38) !important;
+    }
+    body.theme-gold #displayPhone {
+      color: #f6d586 !important;
+    }
+    body.theme-gold #copyPhoneBtn {
+      background: rgba(229, 179, 82, 0.16) !important;
+      border-color: rgba(229, 179, 82, 0.42) !important;
+      color: #fce29e !important;
+    }
+    body.theme-gold #checkPaymentBtn {
+      background: linear-gradient(135deg, #fce29e 0%, #e5b352 50%, #b88128 100%) !important;
+      color: #140e04 !important;
+      box-shadow: 0 12px 30px -8px rgba(229, 179, 82, 0.4) !important;
+    }
+    body.theme-gold #acceptTermsBtn,
+    body.theme-gold #settingsForm button[type="submit"] {
+      background: linear-gradient(135deg, #fce29e 0%, #e5b352 55%, #b88128 100%) !important;
+      color: #140e04 !important;
+    }
+    body.theme-gold #clockDot {
+      background-color: #e5b352 !important;
+    }
